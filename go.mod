@@ -2,7 +2,7 @@ module github.com/ivo9999/kuso-demo-todo-api
 
 go 1.23.0
 
-toolchain go1.26.11
+toolchain go1.27.5
 
 require github.com/jackc/pgx/v5 v5.7.6
 
